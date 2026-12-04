@@ -1,0 +1,783 @@
+{
+ "format_version": 1,
+ "name": "cod2map",
+ "admitted_stage": "release",
+ "original_sha256": "7a89d84dffd383a7e9c228fde1a812ab5b42341c923b03178e220574c70547ca",
+ "original_size": 602112,
+ "toolchain": {
+  "version": "Visual C++ 7.1 13.10.3077",
+  "files": {
+   "bin/cl.exe": "2ecf86a3edfd3deae498e08298e210e984537ce9e11759930561e43f40bd2515",
+   "bin/c1.dll": "11f452af93f8e686b36b348763b33d32ae2766f1b0c360a447053bf44ec50fcc",
+   "bin/c1xx.dll": "353f3d5dcd050b876e1c044b99c4bf47958d255f395a4919f406a19921be4dfa",
+   "bin/c2.dll": "bcd28f39b1798b07989c30a1df471cf87fc20e3802d130901a08f83800e6b81e",
+   "bin/link.exe": "0d5f9712d0da843d787bf4ce4e678abc6b737940996706b2c86101eac9df3e3c",
+   "bin/lib.exe": "3892c55821f628961ebf177537fdb002f3423166ead89c3aa7bc2ea1419fe1eb",
+   "bin/msobj71.dll": "19ce191c44e783e70c762ef13c1e918fc07745c8f64fcfc7b217e73ef667c168",
+   "bin/mspdb71.dll": "85ebd7dcbe1b9fa756f23e5f811d7dfeccdac0de14271f2c18affbf918d8cb79",
+   "bin/msvcr71.dll": "8094af5ee310714caebccaeee7769ffb08048503ba478b879edfef5f1a24fefe",
+   "bin/msvcp71.dll": "df96156f6a548fd6fe5672918de5ae4509d3c810a57bffd2a91de45a3ed5b23b",
+   "lib/libcmt.lib": "6e2b3742e58245de52149137f64281b73db1487a07a31e165fff269fbf9b2ee8",
+   "lib/libcpmt.lib": "c887292bc98d87ab18d151289c68ade30fa078f680b042911312a42a34d659f5",
+   "lib/oldnames.lib": "ace6ebf2ef319936a64b7e1a27f508a2c03c4838908f12e790b6c198845cc6cb"
+  }
+ },
+ "sdk_files": {
+  "Include/windows.h": "c5ae461b1a3cbee914eec883ef55bd7dfd3eb287a8f178c0ed71eb3d1b1fb6f1",
+  "Include/winnt.h": "b86b87e0750e48791e54f8c9983a248cc2ccc3321bca8e5c17f9573410c75eb8",
+  "Include/winbase.h": "8570a7e2a03356b951238bd8377c8109f0ee7d6aeaf67583f0926e5f704820ed",
+  "Include/windef.h": "768f576a3cef2411ad6fbdd92655b4851eb9b91785f7573cdb4bd95755e58b6b",
+  "Include/rpcndr.h": "b19999d959041b7dfb0acd640df04ce4e38674658fe9662be23cdda5b5dcf6ed",
+  "Include/basetsd.h": "6c562f0fd7b055d9f3dc0b649eebd72b9bacf32f5950d74c2a3841b333a56b39"
+ },
+ "dxsdk_files": {
+  "Include/d3dx9.h": "22090a940c1a24ff99205d793ae577e62e700408da3f5925ba17c3739bca2e3a",
+  "Include/d3d9.h": "8fd111cf992e41bf0ecf6b748fccc3a10a30809f072a0ed09e816189fc9d32eb",
+  "Include/d3dx9mesh.h": "6e7c633f3bae373861354b9cf81e0e569d72f6a8dfea18850294b452428ec81a"
+ },
+ "compile_flag_sets": {
+  "cpp": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob2",
+   "/Oy-",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_CONSOLE",
+   "/Zi",
+   "/GS",
+   "/EHsc",
+   "/YX"
+  ],
+  "c": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob2",
+   "/Oy-",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_CONSOLE",
+   "/Zi",
+   "/GS",
+   "/YX"
+  ],
+  "lib": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob2",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_CONSOLE",
+   "/Zi",
+   "/GS"
+  ],
+  "zlib": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob2",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_CONSOLE",
+   "/Zi",
+   "/GS"
+  ]
+ },
+ "include_order": [
+  "{tree}/{tu_dir}",
+  "{tree}",
+  "{vc7}/include",
+  "{sdk}/Include",
+  "{dxsdk}/Include"
+ ],
+ "translation_units": [
+  {
+   "source": "src/cod2map/aabbtree.cpp",
+   "source_sha256": "5b5b7607667d791060181123ce51734774eaeec31ce501288ac2553c978b58f7",
+   "obj": "cod2map_aabbtree.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": ".\\aabbtree.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/src/universal/assertive.cpp",
+   "source_sha256": "ec5961c23974add114e2723a6bb4478e71e20be18a5a08224827346d1c07cdb7",
+   "obj": "src_universal_assertive.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\assertive.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/cod2map/brush.c",
+   "source_sha256": "01519d3fbb9e3c8afdb1aa18bd4436d0a559a4a955e9df0ff74f12f1719b8a7b",
+   "obj": "cod2map_brush.obj",
+   "flags": "c",
+   "language": "c",
+   "compile_path": ".\\brush.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/cod2map/bsp.c",
+   "source_sha256": "539e64baa3af2e998f803667d244ce30b1d7ff4e643861a7bd108586c4c21805",
+   "obj": "cod2map_bsp.obj",
+   "flags": "c",
+   "language": "c",
+   "compile_path": ".\\bsp.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/common/bspfile.c",
+   "source_sha256": "8e47100ffb1c0d883c81b4765c7f11c1ad944c13b93a2ac15a40bab71837bd36",
+   "obj": "common_bspfile.obj",
+   "flags": "c",
+   "language": "c",
+   "compile_path": "\\trees\\cod2src\\common\\bspfile.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/libs/cmdlib/cmdlib.cpp",
+   "source_sha256": "174f57ff76a929cd6e78049c4474baef364e3e4ae90734a40ad157c7fe8738f1",
+   "obj": "libs_cmdlib_cmdlib.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": "\\trees\\cod2src\\libs\\cmdlib\\cmdlib.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/cod2map/collision.cpp",
+   "source_sha256": "55330744bc5432b6dd39612e07587c575e9e0da851401af9e80db3b80ef2af32",
+   "obj": "cod2map_collision.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": ".\\collision.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/common/collvec.cpp",
+   "source_sha256": "1002e2351ca7951c60abee6f3cedb88937ce1b6c573b3cc2eb5f10eaf552d568",
+   "obj": "common_collvec.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": "\\trees\\cod2src\\common\\collvec.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/src/universal/com_memory.cpp",
+   "source_sha256": "2f23343b9c5d17aca8f1ccd4248c04ffbc5b985e790c29b63ace108f31c1fc4d",
+   "obj": "src_universal_com_memory.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\com_memory.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/cod2map/facebsp.c",
+   "source_sha256": "e562baf52008bcdf60329ee0d5d422f46e639fc48feba706e7546305b13ff9a9",
+   "obj": "cod2map_facebsp.obj",
+   "flags": "c",
+   "language": "c",
+   "compile_path": ".\\facebsp.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/cod2map/leakfile.c",
+   "source_sha256": "e2a73653b4cf6486edce6ed0d570a1740aeb7f9ace82ac337ff628047de80b37",
+   "obj": "cod2map_leakfile.obj",
+   "flags": "c",
+   "language": "c",
+   "compile_path": ".\\leakfile.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/cod2map/lightmaps.c",
+   "source_sha256": "d6ce83f95d08edcb9af2d42c90f572c51b535754dfe2f9ad0c97b57e4a568a0c",
+   "obj": "cod2map_lightmaps.obj",
+   "flags": "c",
+   "language": "c",
+   "compile_path": ".\\lightmaps.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/cod2map/map.c",
+   "source_sha256": "2b0506d4b5cd13bdda9e1dfc492a032b0110434e6dcf6cf10a8fb5168d433f9e",
+   "obj": "cod2map_map.obj",
+   "flags": "c",
+   "language": "c",
+   "compile_path": ".\\map.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/cod2map/map_parse.c",
+   "source_sha256": "f540737342f4802c16e34b3424bbf4db761103052393bdd8040363900da59b99",
+   "obj": "cod2map_map_parse.obj",
+   "flags": "c",
+   "language": "c",
+   "compile_path": ".\\map_parse.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/cod2map/materials.cpp",
+   "source_sha256": "45156315abe84cd3a1d39cdeba29cfe4d25e03b75e053b93d6af91536cf6b50d",
+   "obj": "cod2map_materials.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": ".\\materials.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/cod2map/mesh.c",
+   "source_sha256": "fe8836e013057075b2c0d8076481871c656af3ca3993344e70f056473716e3b6",
+   "obj": "cod2map_mesh.obj",
+   "flags": "c",
+   "language": "c",
+   "compile_path": ".\\mesh.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/common/mutex.c",
+   "source_sha256": "bfdff1b8079a3ea5764ca09e2d87a5629de37055d09bc0f5e89b4bd8354cd76c",
+   "obj": "common_mutex.obj",
+   "flags": "lib",
+   "language": "c",
+   "compile_path": "\\trees\\cod2src\\common\\mutex.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/cod2map/patch.c",
+   "source_sha256": "3cf7d02b562332d67b62a6429bd2183507d5fa2eefb6d0dde1d22e5b0214923d",
+   "obj": "cod2map_patch.obj",
+   "flags": "c",
+   "language": "c",
+   "compile_path": ".\\patch.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/common/polylib.c",
+   "source_sha256": "8f6763489da1ca98cc93a05413c8dfcfa9787e00e6fe1e17c9cddaa3de9fcc61",
+   "obj": "common_polylib.obj",
+   "flags": "c",
+   "language": "c",
+   "compile_path": "\\trees\\cod2src\\common\\polylib.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/cod2map/portals.c",
+   "source_sha256": "8fb93dbd5dd23f1b815dbd8c821b79950695bf9ea24a4fc1e1e12d7d2019dddf",
+   "obj": "cod2map_portals.obj",
+   "flags": "c",
+   "language": "c",
+   "compile_path": ".\\portals.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/cod2map/prtfile.c",
+   "source_sha256": "46c8e07831035114ad7fb430917a24b03de17c3ca7b036d29e9ff90c604b1164",
+   "obj": "cod2map_prtfile.obj",
+   "flags": "c",
+   "language": "c",
+   "compile_path": ".\\prtfile.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/cod2map/shadows.cpp",
+   "source_sha256": "ecb58606f11285dfadd862a1d74b4fa458c153ab0bd6b57a4cf5e0954374c72b",
+   "obj": "cod2map_shadows.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": ".\\shadows.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/cod2map/shadows_midpoint.cpp",
+   "source_sha256": "d1cbf994affc95e112a024fe28fa11348c76f0b57c1af61aff186920c305a19d",
+   "obj": "cod2map_shadows_midpoint.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": ".\\shadows_midpoint.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/cod2map/surface.c",
+   "source_sha256": "b7490c64891a73b8c5533b5fdb7e2bb9154ed8175694b4f5f6f669706aa6766b",
+   "obj": "cod2map_surface.obj",
+   "flags": "c",
+   "language": "c",
+   "compile_path": ".\\surface.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/src/universal/surfaceflags.cpp",
+   "source_sha256": "12bc1273dcfd43dd5db668e8931266918fd151e2fd0653d079e067bafdcec15c",
+   "obj": "src_universal_surfaceflags.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\surfaceflags.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/src/universal/tangentspace.cpp",
+   "source_sha256": "6eb456c0071c6487697c19a95eed488225643825bedd5445c27b56a88c0f3cce",
+   "obj": "src_universal_tangentspace.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\tangentspace.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/common/targetplatform.cpp",
+   "source_sha256": "f3ef561a07e25f8395a53712928d3a8d9fa81d97b00bfe8d8e291c0448dbbd29",
+   "obj": "common_targetplatform.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": "\\trees\\cod2src\\common\\targetplatform.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/common/texturevecs.cpp",
+   "source_sha256": "e1d391d0ac35a399bb8f331ca0bfd53323f4ebd625d9142407ee95c71bb07d65",
+   "obj": "common_texturevecs.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": "\\trees\\cod2src\\common\\texturevecs.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/cod2map/threads.c",
+   "source_sha256": "d388e60d84efe66f8efe7bcafcf74c7ad3273f483736b0e1b3bf56843a7299f1",
+   "obj": "cod2map_threads.obj",
+   "flags": "zlib",
+   "language": "c",
+   "compile_path": ".\\threads.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/cod2map/tree.c",
+   "source_sha256": "27794d42df8e9d77dcb8177940f748b859503edb2d8a2274ab7fd19723cce584",
+   "obj": "cod2map_tree.obj",
+   "flags": "c",
+   "language": "c",
+   "compile_path": ".\\tree.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/r_import_db.cpp",
+   "source_sha256": "4d192d31a5cfd5aba3959a671bd5be79e12a562a707cad2fbf3ad7038a8362f9",
+   "obj": "r_import_db.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": ".\\r_import_db.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/src/qcommon/mem_track.cpp",
+   "source_sha256": "b3d980749611a47b040c58a3b8c8a4183cd31a6df81796a21955fa0baa3d42cd",
+   "obj": "src_qcommon_mem_track.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": "\\trees\\cod2src\\src\\qcommon\\mem_track.cpp",
+   "cdrive": true
+  },
+  {
+   "source": "src/cod2map/tris.cpp",
+   "source_sha256": "86653e241e6bd93d21d67fa6367312f2fb165b46a6fe55b37f0b1d204d8b62b4",
+   "obj": "cod2map_tris.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": ".\\tris.cpp",
+   "cdrive": true
+  },
+  {
+   "source": "src/cod2map/tris_coalesce.cpp",
+   "source_sha256": "49502c3ff51729ecd67c3edbab85a47864ada93194ae6eb6cd5efafa42cb6f97",
+   "obj": "cod2map_tris_coalesce.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": ".\\tris_coalesce.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/cod2map/tris_gridtree.cpp",
+   "source_sha256": "5d796522f5cd65cc5cc74148eb633d8d15c008cbff7947183d788523a3d2fb8a",
+   "obj": "cod2map_tris_gridtree.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": ".\\tris_gridtree.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/r_mem_track.cpp",
+   "source_sha256": "deee575167ffe9eb9131a936a23494e1a997b1b0f56a73358a04c690c0ef8a29",
+   "obj": "r_mem_track.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": ".\\r_mem_track.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/cod2map/tris_mergeconcave.cpp",
+   "source_sha256": "86db23f0c026ce8c69f7aa4ad92cb2db2d5050c367fdc8d4b0461d2300001245",
+   "obj": "cod2map_tris_mergeconcave.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": ".\\tris_mergeconcave.cpp",
+   "cdrive": true
+  },
+  {
+   "source": "src/cod2map/tris_mergeverts.cpp",
+   "source_sha256": "a9b8e480c73a4b3b265ba7e8cfec1c38f73d240ab18ca7caa326acf64c8a9104",
+   "obj": "cod2map_tris_mergeverts.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": ".\\tris_mergeverts.cpp",
+   "cdrive": true
+  },
+  {
+   "source": "src/cod2map/tris_tesselate.cpp",
+   "source_sha256": "f5afdbd5c68a595b68889724d39af2462d784e848a08b7ed673ded82e97cb7e7",
+   "obj": "cod2map_tris_tesselate.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": ".\\tris_tesselate.cpp",
+   "cdrive": true
+  },
+  {
+   "source": "src/cod2map/tris_tjunc.cpp",
+   "source_sha256": "536921ec3e429be3959e5f087ae943b9e5d23854d3b68fa865ff670fa861fb92",
+   "obj": "cod2map_tris_tjunc.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": ".\\tris_tjunc.cpp",
+   "cdrive": true
+  },
+  {
+   "source": "src/cod2map/vis.c",
+   "source_sha256": "0779500d35c2239fc07a14537ed3e793e1facbdd8a35d6a9e5fb5f4ed5213f7f",
+   "obj": "cod2map_vis.obj",
+   "flags": "c",
+   "language": "c",
+   "compile_path": ".\\vis.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/cod2map/visflow.c",
+   "source_sha256": "0ddf34480588fa9d1e0acbefeb12a73dc694bc0b3baa65ae8c6eeb6db37ea52c",
+   "obj": "cod2map_visflow.obj",
+   "flags": "c",
+   "language": "c",
+   "compile_path": ".\\visflow.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/cod2map/writebsp.c",
+   "source_sha256": "bd8d780a1d9aff795e03fd182f37e8902a22cc73686fa4dbf8d1a728df6fedb8",
+   "obj": "cod2map_writebsp.obj",
+   "flags": "c",
+   "language": "c",
+   "compile_path": ".\\writebsp.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/src/universal/com_files.cpp",
+   "source_sha256": "616507b21fb06270fd42aee0534ed94fa1adbd708c6a4497aa29d410dda3839f",
+   "obj": "src_universal_com_files.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\com_files.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/src/universal/com_math.cpp",
+   "source_sha256": "7b91095bf79d1854a832d7930a825abed61a6572dda3872317d23ddd705bb048",
+   "obj": "src_universal_com_math.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\com_math.cpp",
+   "cdrive": true
+  },
+  {
+   "source": "src/src/universal/com_shared.cpp",
+   "source_sha256": "ccf40364e119a16b0a1ef34671af655ff12f52131157703a8801cb3d94a17439",
+   "obj": "src_universal_com_shared.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\com_shared.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/src/universal/dvar.cpp",
+   "source_sha256": "210395b468aa1fd11299b9d7713a865180cb85b591d8f2554094f241de9c1274",
+   "obj": "src_universal_dvar.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\dvar.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/src/universal/q_parse.cpp",
+   "source_sha256": "72977676ca6012248dd7fed81f52c1a2a6c36614c8e9139700b94d39b9ac5d5c",
+   "obj": "src_universal_q_parse.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\q_parse.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/src/universal/q_shared.cpp",
+   "source_sha256": "7686f7b4c2ba6ace91da30c61661cc154b0860390aed3ac2b0ed112a935a395e",
+   "obj": "src_universal_q_shared.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\q_shared.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/src/win32/win_shared.cpp",
+   "source_sha256": "c27b4d49bfec119c803bb7b5ece995ee74f8da133e7a9076d721f34bb20c7d5d",
+   "obj": "src_win32_win_shared.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": "\\trees\\cod2src\\src\\win32\\win_shared.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/src/qcommon/threads.cpp",
+   "source_sha256": "b89189cdfbd973c3c7ab8d4f2df651f1b4a7db4c10357576225c5a7b637d475f",
+   "obj": "src_qcommon_threads.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": "\\trees\\cod2src\\src\\qcommon\\threads.cpp",
+   "cdrive": false
+  },
+  {
+   "source": "src/libs/zlib/adler32.c",
+   "source_sha256": "7a921ef4c444aa3f49c312b39499e17bf12b25856ca5a904ea768037016ab337",
+   "obj": "libs_zlib_adler32.obj",
+   "flags": "zlib",
+   "language": "c",
+   "compile_path": "\\trees\\cod2src\\libs\\zlib\\adler32.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/libs/zlib/compress.c",
+   "source_sha256": "33dc3e2ae63b27e605a741eff245a9f01358a77593bae6c46502ccbff2f968a3",
+   "obj": "libs_zlib_compress.obj",
+   "flags": "zlib",
+   "language": "c",
+   "compile_path": "\\trees\\cod2src\\libs\\zlib\\compress.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/libs/zlib/deflate.c",
+   "source_sha256": "24de2ffce0907d7692fc6eb5abcc200e9781a8eca24d8db9289f709fcdf5e3be",
+   "obj": "libs_zlib_deflate.obj",
+   "flags": "zlib",
+   "language": "c",
+   "compile_path": "\\trees\\cod2src\\libs\\zlib\\deflate.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/libs/zlib/infblock.c",
+   "source_sha256": "1cfa0a18cca9ac6f8d201eb4f86ca8bc910cf6ad9a7a62c631163de484d504fb",
+   "obj": "libs_zlib_infblock.obj",
+   "flags": "zlib",
+   "language": "c",
+   "compile_path": "\\trees\\cod2src\\libs\\zlib\\infblock.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/libs/zlib/infcodes.c",
+   "source_sha256": "524e1f47ad64638cd2fd6dd163a8290b313f4d65968e20bd4e05860e1c4d0a4b",
+   "obj": "libs_zlib_infcodes.obj",
+   "flags": "zlib",
+   "language": "c",
+   "compile_path": "\\trees\\cod2src\\libs\\zlib\\infcodes.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/libs/zlib/inffast.c",
+   "source_sha256": "5820860f1fb119c0acb8a65ee31115cccbdcaca342feb1e37e00b98b0c462ced",
+   "obj": "libs_zlib_inffast.obj",
+   "flags": "zlib",
+   "language": "c",
+   "compile_path": "\\trees\\cod2src\\libs\\zlib\\inffast.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/libs/zlib/inflate.c",
+   "source_sha256": "ae643f81db42e3664ac56050146dc90212aba4f450aadcb8ed54908b494887d4",
+   "obj": "libs_zlib_inflate.obj",
+   "flags": "zlib",
+   "language": "c",
+   "compile_path": "\\trees\\cod2src\\libs\\zlib\\inflate.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/libs/zlib/inftrees.c",
+   "source_sha256": "43ac236f9a64e933ec06e5bde627e9bb2bda553f6db4b605ecff6862347cbf84",
+   "obj": "libs_zlib_inftrees.obj",
+   "flags": "zlib",
+   "language": "c",
+   "compile_path": "\\trees\\cod2src\\libs\\zlib\\inftrees.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/libs/zlib/infutil.c",
+   "source_sha256": "2eff9ccdaca4150aaa0a7b9870b269f1c1898dcf05b0ae5da280c29d0f2b50d2",
+   "obj": "libs_zlib_infutil.obj",
+   "flags": "zlib",
+   "language": "c",
+   "compile_path": "\\trees\\cod2src\\libs\\zlib\\infutil.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/libs/zlib/trees.c",
+   "source_sha256": "41ea406e6be0b4f9d92c1877e89093868f5f25a723688880cd05cda1b5107f1f",
+   "obj": "libs_zlib_trees.obj",
+   "flags": "zlib",
+   "language": "c",
+   "compile_path": "\\trees\\cod2src\\libs\\zlib\\trees.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/libs/zlib/uncompr.c",
+   "source_sha256": "31d19ae0f3284924d97d770525c0f2b9e5d4384f0d3ef90aa56a618a1fe7b565",
+   "obj": "libs_zlib_uncompr.obj",
+   "flags": "zlib",
+   "language": "c",
+   "compile_path": "\\trees\\cod2src\\libs\\zlib\\uncompr.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/libs/zlib/unzip.c",
+   "source_sha256": "d15d3cbf939abc2316105bb48121cf9bcc9cd63c292f5551af5ccdd1566db9e4",
+   "obj": "libs_zlib_unzip.obj",
+   "flags": "c",
+   "language": "c",
+   "compile_path": "\\trees\\cod2src\\libs\\zlib\\unzip.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/libs/zlib/zutil.c",
+   "source_sha256": "795ff07b62cde4a00ee5dd6d414e6efba32ee82d7c924645afa57bf22bd84e47",
+   "obj": "libs_zlib_zutil.obj",
+   "flags": "c",
+   "language": "c",
+   "compile_path": "\\trees\\cod2src\\libs\\zlib\\zutil.c",
+   "cdrive": false
+  },
+  {
+   "source": "src/libs/cmdlib/cmdlib_fs.cpp",
+   "source_sha256": "f547f889563164871be24b399b9cf334fafcd0ff9b603b2e30e11f7ad29bc4ee",
+   "obj": "libs_cmdlib_cmdlib_fs.obj",
+   "flags": "cpp",
+   "language": "cpp",
+   "compile_path": "\\trees\\cod2src\\libs\\cmdlib\\cmdlib_fs.cpp",
+   "cdrive": false
+  }
+ ],
+ "source_headers": {
+  "src/cod2map/aabbtree.h": "cc44ad5ea25132845eab43aed6bd1a0738baaf459c2abf5226319f7788036259",
+  "src/cod2map/mesh.h": "300c51f6ad15f4bfb3d9cce7cfba83b247b26bc86859e1360473d42cc11d3594",
+  "src/cod2map/plane_remap.h": "7b27a077663cec5196e3348b9067a3eeac2bc0e13fb5a82b77a583a08046f437",
+  "src/cod2map/qbsp.h": "4eb223afbee25ba35ad65cf6ba03ee307ad5ec8eaa9709df57a96dec3497d828",
+  "src/cod2map/shaders.h": "aa69afb9eaba07175ea2b3852a252971df20034f8dd099740c4b562b46acb39f",
+  "src/cod2map/terrain_surface.h": "8a7d02e84b9fc2ad42224de11c40736baae1a556517bdedb2f34a82b255d1370",
+  "src/cod2map/tris.h": "c3f841b79c2cec2d991d4cf996b0af1373e4b461eb9866948921edec0c906627",
+  "src/cod2map/tris_auxdata.h": "2e4d01fcf20da25a8ab370c0f9e767123c5aed737585157b56f595bc87327fdd",
+  "src/cod2map/tristrip.h": "429396bce55d6851bc6f72983df5d657ae265d60901e5c65fbbf1580ca97bd07",
+  "src/cod2map/vis.h": "6ee1854fda9b2c1047d405fc458e4b45289f4d4734875c5a5c419a2c9ac6de63",
+  "src/common/bspfile.h": "837cc2a1558160711d29e845b07a35aa485f52b669e63e5474bbd4e02b9b77ff",
+  "src/common/byte4copy.h": "17c1bbee439c1547ced2a4296b27f5f6946b5fc71ac9f1152922c2fa89065ac4",
+  "src/common/cmdlib.h": "ce4d25405f735dc469af733815dcac0b829960fa3dd71e55275dea45a3cb4d6a",
+  "src/common/cmdlib_path.h": "99e3bf897f85b92cbab7ac6aa51d712cfce0f5c51bc12d02a8c89ce38fbf8c87",
+  "src/common/imagelib.h": "a0a5ffecb598f9b0fce87dfefbdcc592895caeee4b7f8957d1b2948811d15d06",
+  "src/common/mathlib.h": "4cd2786ed7fe83527ccfe70ea6d6c802c5e7144de107d947179f21f8fc6a8122",
+  "src/common/polylib.h": "fba03ab3d936ae80c8cffba0323017d4a8d9e694aebde4f377c7a3b023fb864a",
+  "src/common/q_round.h": "3cf82c675ee7ed05c0af9d65260d33074fd0762089bf220613c98cf288303486",
+  "src/common/q_shared.h": "54bb732413fd27957ab1ce0eef227cf6df85b8da16d41dd53d3efcf2428169ac",
+  "src/common/q_shared_vectors.h": "8d97f307c306e97e864c7399ecd6c244afd2bb8bf1a4e3a9299687e9f729691b",
+  "src/common/scriplib.h": "2438064759088d4bed405328b42f41891c22cc5a4c88133a824a1a2836be638f",
+  "src/common/targetplatform.h": "de99538e5471809b6532264acb54e8e5b17e817667c29f02f580099fb47185f4",
+  "src/common/texturevecs.h": "7d2aa32fcd40b17f7620bd628db47db67a5dd4abe3f1afaab376a04eac1f7582",
+  "src/common/threads.h": "61516a5646130c7d26f66e421ae15b168e04d2fe9c65e205e15f8e832f31b20b",
+  "src/libs/cmdlib/cmdlib.h": "b1223a5b3dc90d3cfe49a7120ffe5a92f8e5f1f459d88162f79a75c2790bbdde",
+  "src/libs/zlib/deflate.h": "094cdbd9e851140334099f46a2047b9ee722dcc3f2cf3c0b32e4b56dd5cab823",
+  "src/libs/zlib/infblock.h": "8e2b864ee159b0e8bc6ca7a9ac71369b3dc06588ea0d6c2b9e8b2d2248ef8004",
+  "src/libs/zlib/infcodes.h": "665310317ceba2af7032fd50d16eaf191f0ae0c805af712f9f9f655807355c89",
+  "src/libs/zlib/inffast.h": "d446d816a4416c849c7e706c583f2f6500ebaa7840d60f4ce2d81a05363e5a35",
+  "src/libs/zlib/inffixed.h": "2a28f6ec7a9042b31ee2f214aff62a8ae9ab079a584e278a8e7e0f156b329d9e",
+  "src/libs/zlib/inftrees.h": "52e1dac5dbd3fa922273adea9dae6c6b8c74acc58e1254f6af0bd47691ec36af",
+  "src/libs/zlib/infutil.h": "e235b2fae8e43eb084c8cccd765a1ea8ebceb9cbfe2f6c3852c1cc4caed340ee",
+  "src/libs/zlib/trees.h": "81579041310716219bbbf7c98849d91f5aeabdd7eadb1f8e9d7e2aa57724b58b",
+  "src/libs/zlib/unzip_layout.h": "4b26bd285c6130e53a6b817248bbe44caea72ec806491b92c79b933ab15338e9",
+  "src/libs/zlib/zconf.h": "7f991f3b845b18fe68520af54f800c2e2756c26be419b42b46e59b57c492e56a",
+  "src/libs/zlib/zlib.h": "7388aeb8cc550dcbc158fd43dc90ee900f5fc6a3d055ceaf4c83aa441e6d387f",
+  "src/libs/zlib/zutil.h": "07a2a41547262b9894db1ad591e724e61f1aa44075bb00538a621a09ef4633ff",
+  "src/src/qcommon/qfiles.h": "985c99e54fa7b1043ee1399f91c3c389cb938845a46b9c8298d9bf6f69ce8b33",
+  "src/src/qcommon/unzip_layout.h": "4ce106968c0e22d402a6f1e07502e671ae5263f6658252d751e2792ee4034af1",
+  "src/src/universal/assertive.h": "0033bac7b7a3cbc689352932d014ca3bf97953eb187b8f868c3218f144d9d695",
+  "src/src/universal/com_math.h": "f1a7373812366a90452361f866785c1da54592ea93b0b3a570a7f3c60ad1d62c",
+  "src/src/universal/com_memory.h": "84460c307f5a16c91dd9f8e41e5e7d04099c3d43581027df23bb2d4da825c74b",
+  "src/src/universal/com_vector.h": "070b16db2d33248daddb6357a1c0104297fe1f66adcb3c6e6f5efea237e11527",
+  "src/src/universal/cvar.h": "29fc5cc0b914c95525de4d2d5cbf3f68217c8f450deac0dd69eb4f332ee167db",
+  "src/src/universal/cvar_vm.h": "18f25daa6f9be01243a68719de18fc36b21a91541daafb893653a9bf2a378ef6",
+  "src/src/universal/dvar.h": "ebff4b1df3d0a2f1dac370341831f0d6a76b9fb2a0aa7f6612f030c04efef2d8",
+  "src/src/universal/q_math.h": "cfc6999be61c246cb0368c1baa581642d98f5676b7369331a0b580bde76ee97a",
+  "src/src/universal/q_parse.h": "2b0639ee14111adb091c91057269a157e9d561d1a5cace2b4375809ae971ba9f",
+  "src/src/universal/surfaceflags.h": "8a3c242041be402475c9c4f0dfc0fe0837c9c42a20bb9aea57abd65d795f5687",
+  "src/src/universal/tangentspace.h": "37a1dbbe9edf38ab3b5cfa1b91eba0229c4706696b52fd02b2e65b34343bc9f7",
+  "src/src/xanim/xanim_public.h": "1e80bd7b6031931ca8fd43506589bd17d6fd4ad7dac3711a4b8140f8a71b318a"
+ },
+ "link_flags": [
+  "/NOLOGO",
+  "/SUBSYSTEM:CONSOLE",
+  "/MACHINE:X86",
+  "/INCREMENTAL:NO",
+  "/DEBUG",
+  "/STACK:0x400000",
+  "/PDBALTPATH:c:\\trees\\cod2\\bin\\cod2map.pdb"
+ ],
+ "library_dirs": [
+  "{link_sdk}/lib",
+  "{vc7}/lib",
+  "{vc7}/PlatformSDK/lib"
+ ],
+ "libraries": [
+  "d3dx9.lib",
+  "kernel32.lib",
+  "user32.lib",
+  "gdi32.lib"
+ ],
+ "metadata": {
+  "timestamp": 1141778678,
+  "rsds_guid_hex": "68c7786d090e3443b9c1584fafa6c251",
+  "rsds_age": 28
+ },
+ "library_files": {
+  "link_sdk": {
+   "lib/d3dx9.lib": "b8e6e388d83849328cd291064b075369233f20153bc6ad575aaab557cd89241b",
+   "lib/user32.lib": "0e3b9285cbdc030fdd124c9f45fa522e9f8d2476bfc383c6d17257be56000de2",
+   "lib/gdi32.lib": "52afc34ebfb1ee7b699cf3f36da11b963db1a754a725437c48c4c1f082b5041b"
+  },
+  "vc7": {
+   "PlatformSDK/lib/kernel32.lib": "96bacd10af0d93868e98a9d06ebe22b72f0b2be6b74dbb5abf2095caf3618c83"
+  }
+ }
+}
